@@ -1,6 +1,7 @@
 // Load interactive tool code only on the route that uses it, before hydration.
 export async function loadRoutePage(rawPath: string) {
   const path = rawPath.replace(/\/+$/, '');
+  if (path === '/archive' || path.startsWith('/archive/')) return (await import('./archive-pages')).archivePageFor(path);
   if (path === '') return (await import('./landing-home')).InstitutionHome;
   if (path === '/union') return (await import('./union-page')).UnionPage;
   if (path === '/open/courses' || path === '/open/courses/financial-systems') {

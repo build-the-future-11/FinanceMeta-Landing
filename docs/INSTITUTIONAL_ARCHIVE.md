@@ -1,0 +1,13 @@
+# Institutional archive
+
+The `/archive` section adds 121 records and 11 directory, timeline and evidence pages to the existing site. It uses the existing React/Vite routes, design tokens, prerendering, navigation, metadata and sitemap. A listed initiative is an inventory entry; it is not proof of delivery, publication or impact.
+
+`src/content/institutional-registry.json` is the reviewed public snapshot. Only these fields are permitted: ID, category, title, aliases, recorded objective, public status and summary, dated timeline entries, deliverables, curated public links and related IDs. Private correspondence, source paths, relationship CRM entries, participant records and unconfirmed personal attributions do not belong in this repository. Public summaries preserve negative and inconclusive research findings.
+
+`archive-record-routes.json` contains compact titles grouped by ID prefix. The position within each group encodes the numeric ID. Keep IDs stable and contiguous when editing this snapshot; do not delete or reorder a record silently. A future removal or noncontiguous ID requires changing the compact route representation. Tests compare route titles and IDs against the public records. Full record content is loaded with the archive page rather than the shared application shell, preserving the existing shared-JavaScript budget.
+
+Search matches IDs, aliases, objectives and evidence summaries. Category pages and evidence-status filters narrow the directory. Query and status are retained in the URL. Record pages render their status, objectives, timeline, team-attribution boundary, deliverables and source links before JavaScript runs. Unknown dates, outcomes and teams remain explicit. The timeline includes every month, including months without verified primary evidence. The impact page does not turn missing evidence into zeroes.
+
+After an approved content edit, run the existing `npm run check:local`. With Playwright Chromium installed, run `node scripts/verify-archive-browser.mjs`; it starts its own local QA server and checks search, filter persistence, empty/reset states, navigation, four viewport widths and both themes. Evidence is written under `evidence/archive-browser/` by default, or `QA_EVIDENCE_DIR`. `QA_ORIGIN` can point to an already-running candidate. Automated accessibility scans supplement visual review and do not establish full accessibility conformance.
+
+The Release Check workflow runs this acceptance script after the existing release and browser checks. A release still requires a clean checkout, an exact source revision and the unchanged existing release checks. Publication review, institutional approval and production promotion remain separate from a passing build.
