@@ -10,7 +10,7 @@ test('FinanceMeta links its public research network without merging product iden
   for (const destination of [
     'https://finance4all-global-reach.vercel.app/',
     'https://iy-ern.vercel.app',
-    'https://thebu1ld.com/network',
+    'https://thebu1ld.com/projects',
   ]) {
     assert.match(footer, new RegExp(destination.replaceAll('.', '\\.') ));
   }
