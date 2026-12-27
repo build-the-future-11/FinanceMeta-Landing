@@ -25,7 +25,7 @@ try {
   const search=page.getByRole('searchbox',{name:'Search the archive'});
   await search.fill('FinanceJEPA');await page.waitForFunction(()=>document.querySelectorAll('.archive-row').length===1);
   assert.match(await page.locator('.archive-row').innerText(),/FI-JEPA/);
-  await page.getByLabel('Evidence status').selectOption('Closed: negative result');
+  await page.getByLabel('Evidence status').selectOption('Development results · strong baselines remain ahead');
   await page.reload({waitUntil:'networkidle'});assert.equal(await search.inputValue(),'FinanceJEPA');assert.equal(await page.locator('.archive-row').count(),1);
   await page.getByRole('button',{name:'Clear filters'}).click();assert.equal(await page.locator('.archive-row').count(),121);
   await search.fill('no-matching-record-xyz');assert.equal(await page.locator('.archive-row').count(),0);assert.ok(await page.getByText('No records match these filters.',{exact:false}).isVisible());
