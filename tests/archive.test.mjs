@@ -25,9 +25,9 @@ test('all inventory records have stable unique routes without fabricated complet
   assert.equal(data.records.filter(r=>r.category==='event').length,44);
 });
 test('terminal research and pending impact remain explicit',()=>{
-  const fi=data.records.find(r=>r.id==='F4A-R002');assert.equal(fi.public_status,'Closed: negative result');assert.match(fi.public_summary,/worse/);
-  assert.equal(data.records.find(r=>r.id==='F4A-R004').public_status,'Archived placeholder');
-  assert.match(data.records.find(r=>r.id==='F4A-R001').public_summary,/did not meet/);
+  const fi=data.records.find(r=>r.id==='F4A-R002');assert.match(fi.public_status,/Development results/);assert.match(fi.public_summary,/underperformed/);assert.match(fi.public_summary,/18 cells/);
+  assert.match(data.records.find(r=>r.id==='F4A-R004').public_status,/Archived concept/);
+  assert.match(data.records.find(r=>r.id==='F4A-R001').public_summary,/practical-support criteria fail/);
 });
 test('every archive detail renders its status and evidence boundary before JavaScript',()=>{
   for(const record of data.records){const html=readFileSync('dist/archive/records/'+record.id.toLowerCase()+'.html','utf8');assert.ok(html.includes(record.id));assert.ok(html.includes(record.public_status));assert.match(html,/Recorded objective/);assert.match(html,/People and review/);assert.match(html,/Source access/);}

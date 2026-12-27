@@ -38,7 +38,7 @@ for (const marker of styleMarkers) {
 
 console.log("FinanceMeta accessibility check passed: keyboard, mobile navigation, theme, and reduced-motion contracts are present.");
 
-const newComponents=readFileSync('src/components.tsx','utf8');
+const newComponents=readFileSync('src/shell-components.tsx','utf8');
 const directory=readFileSync('src/directory.tsx','utf8');
 const newSite=readFileSync('src/site.tsx','utf8');
 const newStyles=readFileSync('src/index.css','utf8');

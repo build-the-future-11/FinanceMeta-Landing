@@ -10,9 +10,9 @@
         "FREM S8",
         "Fourier-reservoir engram memory"
       ],
-      "description": "Financial regime-aware episodic memory for financial forecasting and strategy selection. Complete benchmarking, including the negative 153-week backtest result.",
-      "public_status": "Negative / inconclusive result",
-      "public_summary": "The retained S8 development study did not meet its predictive or economic criteria. Successor research remains separate.",
+      "description": "Financial regime-aware episodic memory for financial forecasting and strategy selection.",
+      "public_status": "Development results \u00b7 negative / inconclusive",
+      "public_summary": "The retained S8 study covers 153 weeks and three ETFs. Its modeled ending wealth was $98,745.27 versus $104,927.25 for equal-weight assets from a $100,000 start. Predictive intervals include zero and practical-support criteria fail. This is a retained development study, not a profitable strategy or independent replication. Current-vintage and survivor-universe limitations remain. The standalone successor lacks its canonical licensed panel.",
       "timeline": [
         {
           "date": "2026-10-14",
@@ -35,8 +35,8 @@
         "FinanceJEPA"
       ],
       "description": "Joint-embedding predictive architectures for financial time series and latent market representations.",
-      "public_status": "Closed: negative result",
-      "public_summary": "The retained three-seed macroeconomic study performed worse than the matched raw-context Ridge control. One operator ablation was non-identifying.",
+      "public_status": "Development results \u00b7 strong baselines remain ahead",
+      "public_summary": "The closed v1 comparison underperformed matched raw-context Ridge. A distinct v2 synthetic development matrix has 18 cells across six arms and three seeds: full mean MSE 0.353771 versus boosting 0.268734 and PCA 0.286794, with no full-model wins over boosting. Synthetic development results do not establish financial-market efficacy or generalization. The v1 operator ablation is nonidentifying. The v2 comparison is separate from v1 and has not become a protected confirmation study.",
       "timeline": [
         {
           "date": "2026-09-30",
@@ -62,9 +62,9 @@
       "aliases": [
         "LGWM-Hedge-Fund"
       ],
-      "description": "Recover the original mathematical specification, experiments and financial applications.",
-      "public_status": "Incomplete research",
-      "public_summary": "An interrupted research campaign has retained completions and failures. Full validation and reporting remain incomplete.",
+      "description": "Study how leverage, liquidity and liquidation links can propagate shocks through financial networks.",
+      "public_status": "Paused \u00b7 numerical diagnosis remains open",
+      "public_summary": "The retained 33-cell matrix contains 12 compatible completions, one failed fit, one interrupted fit and 19 unstarted cells. The failed fit records a nonfinite gradient norm at clipping. The recorded failure point does not establish the numerical root cause. No complete comparison or efficacy conclusion is available. The retained local experiment and separate development repository are distinct source versions; no public code release is linked here.",
       "timeline": [],
       "deliverables": [],
       "public_links": [],
@@ -78,8 +78,8 @@
         "EigenFinance"
       ],
       "description": "Spectral and eigenstructure-based approaches to financial markets and portfolio modeling.",
-      "public_status": "Archived placeholder",
-      "public_summary": "The recovered repository contains a license and placeholder README, with no implementation or empirical result.",
+      "public_status": "Archived concept \u00b7 implementation not recovered",
+      "public_summary": "The recovered EigenFinance source is a reserved concept, not a completed implemented study. EigenFinance and Eigen-JEPA are distinct identities. The Eigen-JEPA repository cannot be substituted as an implementation of this project.",
       "timeline": [],
       "deliverables": [],
       "public_links": [],
@@ -91,8 +91,8 @@
       "title": "CAUSAL-ALPHA",
       "aliases": [],
       "description": "Investigate causal rather than correlational sources of financial predictive signals.",
-      "public_status": "Research under review",
-      "public_summary": "Existing causal-method research and its limitations are being reconciled. Publication readiness is not established.",
+      "public_status": "Development record \u00b7 mixed and invalid attempts retained",
+      "public_summary": "The retained record includes negative, mixed and resource-invalid numerical attempts. Software checks do not establish predictive or economic efficacy. The incomplete numerical evidence cannot support a general performance claim. Invalid and incomplete attempts remain distinct from valid negative results.",
       "timeline": [],
       "deliverables": [],
       "public_links": [],
@@ -215,9 +215,9 @@
       "category": "research",
       "title": "Market Data Integrity Toolkit",
       "aliases": [],
-      "description": "Tools for detecting leakage, timestamp inconsistencies and financial dataset quality problems.",
-      "public_status": "Verification pending",
-      "public_summary": "This initiative is listed in the 2026 inventory. Its delivery status has not been established.",
+      "description": "A reproducible CSV checker for schema, timestamps, ordering, cadence, finite values, OHLC consistency, volume and provenance, including daylight-saving ambiguity and overwrite protection.",
+      "public_status": "Local prototype \u00b7 synthetic software checks pass",
+      "public_summary": "The local candidate passes 70 deterministic synthetic fixtures and 12 focused tests. All six injected fault classes are detected at the expected location; clean-fixture false-positive rate is zero. These are implementer-run synthetic correctness checks. They do not certify real vendor data, exchange calendars, corporate actions, point-in-time availability or investment performance. Independent technical review remains open.",
       "timeline": [],
       "deliverables": [],
       "public_links": [],
