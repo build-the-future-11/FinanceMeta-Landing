@@ -1,11 +1,8 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
-import { projects, publications, publicationPath } from './content/research';
+import shellCatalog from './content/shell-catalog.json';
 import { createReadingListStore, readingListKey, type SavedEntry } from './lib/reading-list';
 
-export const readingCatalog = [
-  ...projects.map(p => ({ href: `/research/projects/${p.slug}`, title: p.name, description: p.question, type: 'Research record', detail: p.status })),
-  ...publications.map(p => ({ href: publicationPath(p), title: p.title, description: p.abstract, type: 'Explainer', detail: `${p.readMinutes} min read` })),
-];
+export const readingCatalog = shellCatalog.readingCatalog;
 const allowed = new Set(readingCatalog.map(item => item.href));
 type ReadingState = { entries: SavedEntry[]; ready: boolean; message: string; update: (entries: SavedEntry[]) => void };
 const ReadingContext = createContext<ReadingState>({ entries: [], ready: false, message: '', update: () => {} });

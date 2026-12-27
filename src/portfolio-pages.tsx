@@ -1,6 +1,8 @@
 import { Directory } from './directory';
 import { Arrow, CTA, Section, StatusBadge } from './components';
 import { portfolioMetadata, portfolioProjects, portfolioSlug, portfolioStateLabel } from './content/portfolio';
+import { projects, getLab } from './content/research';
+import type { Project } from './content/models';
 import type { PortfolioProject } from './content/portfolio';
 import type { DirectoryItem } from './lib/directory';
 import type { ComponentType } from 'react';
@@ -18,6 +20,23 @@ export const portfolioItems: DirectoryItem[] = portfolioProjects.map(project => 
   date: project.gate_review,
   searchText: `${project.id} ${project.activation_gate} ${project.owner} ${project.reviewer}`,
 }));
+
+export const allProjectItems: DirectoryItem[] = [
+  ...projects.map(project => ({ slug: `research-${project.slug}`, title: project.name, description: project.question,
+    href: `/research/projects/${project.slug}`, type: 'Research & tools', status: project.status,
+    topics: project.keywords, date: project.updated, searchText: `${project.abstract} ${project.results} ${getLab(project.lab).title}` })),
+  ...portfolioItems.map(item => ({ ...item, type: 'Program portfolio', searchText: `${item.type} ${item.searchText}` })),
+];
+
+function ResearchRecord({ project }: { project: Project }) {
+  const href = `/research/projects/${project.slug}`;
+  return <article className="portfolio-record-row">
+    <div className="portfolio-record-id"><strong>Research</strong><span>{getLab(project.lab).short}</span></div>
+    <div className="portfolio-record-copy"><h3><a href={href}>{project.name}</a></h3><p>{project.question}</p></div>
+    <div className="portfolio-record-state"><StatusBadge>{project.status}</StatusBadge><span>{project.statusNote}</span></div>
+    <a className="portfolio-record-open" href={href} aria-label={`Open ${project.name}`}><span>View record</span><Arrow /></a>
+  </article>;
+}
 
 function PortfolioCard({ project }: { project: PortfolioProject }) {
   const href = `/projects/${portfolioSlug(project)}`;
@@ -43,33 +62,36 @@ export function PortfolioDirectory() {
       <div className="portfolio-introduction">
         <p className="eyebrow">FinanceMeta / Public project register</p>
         <h1>Projects, with the record left intact.</h1>
-        <p className="portfolio-deck">A public index of 48 proposed, gated, and locally prototyped initiatives. Each record states what exists, what comes next, and what must be true before activation.</p>
+        <p className="portfolio-deck">Explore {projects.length} research and tool records alongside the {portfolioProjects.length}-record program portfolio. Find a question, inspect its status, and follow the work from proposal to retained evidence.</p>
         <nav className="portfolio-reference-links" aria-label="Portfolio references">
           <a href="/research/projects">Research index <Arrow /></a>
           <a href={registryUrl}>Source registry <Arrow /></a>
         </nav>
       </div>
       <aside className="portfolio-register-note" aria-label="Register details">
-        <p>Register / {portfolioMetadata.id}</p>
+        <p>Research and related program records</p>
         <dl>
-          <div><dt>Records</dt><dd>{portfolioProjects.length}</dd></div>
+          <div><dt>Research & tools</dt><dd>{projects.length}</dd></div>
+          <div><dt>Program portfolio</dt><dd>{portfolioProjects.length}</dd></div>
           <div><dt>Planning window</dt><dd><time dateTime={portfolioMetadata.planningWindow.start}>{portfolioMetadata.planningWindow.start}</time> — <time dateTime={portfolioMetadata.planningWindow.end}>{portfolioMetadata.planningWindow.end}</time></dd></div>
-          <div><dt>Last reconciled</dt><dd><time dateTime={portfolioMetadata.lastReconciled}>{portfolioMetadata.lastReconciled}</time></dd></div>
+          <div><dt>Research updated</dt><dd><time dateTime="2026-12-26">26 December 2026</time></dd></div>
         </dl>
       </aside>
     </header>
     <section className="portfolio-status-ledger" aria-labelledby="portfolio-status-title">
-      <div><p className="eyebrow">Current distribution</p><h2 id="portfolio-status-title">Portfolio states</h2></div>
+      <div><p className="eyebrow">48-record program portfolio</p><h2 id="portfolio-status-title">Program planning states</h2></div>
       <dl>
         {[...counts].map(([state, count]) => <div key={state}><dt>{portfolioStateLabel(state)}</dt><dd>{count}</dd></div>)}
       </dl>
     </section>
-    <aside className="portfolio-boundary" aria-label="Evidence boundary"><span>Evidence boundary</span><p>{portfolioMetadata.statusBoundary}</p></aside>
+    <aside className="portfolio-boundary" aria-label="Evidence boundary"><span>Reading the catalog</span><p>Research records and related program plans can describe different parts of the same work. Entries are not a count of distinct completed studies. Proposals are unevaluated; retained negative results and unresolved scopes stay visible.</p></aside>
     <section className="portfolio-index" aria-labelledby="portfolio-index-title">
-      <div className="portfolio-index-heading"><div><p className="eyebrow">Canonical index</p><h2 id="portfolio-index-title">All project records</h2></div><p>Search by project, action, gate, owner, or review state.</p></div>
+      <div className="portfolio-index-heading"><div><p className="eyebrow">The full catalog</p><h2 id="portfolio-index-title">All project records</h2></div><p>Search research, tools and program plans by question, topic or status.</p></div>
       <div className="portfolio-directory">
-        <Directory items={portfolioItems} filters={['type', 'status', 'topics']} label="Search all FinanceMeta projects">
-          {item => <PortfolioCard project={portfolioProjects.find(project => portfolioSlug(project) === item.slug)!} />}
+        <Directory items={allProjectItems} filters={['type', 'status', 'topics']} label="Search all FinanceMeta projects">
+          {item => item.type === 'Research & tools'
+            ? <ResearchRecord project={projects.find(project => `research-${project.slug}` === item.slug)!} />
+            : <PortfolioCard project={portfolioProjects.find(project => portfolioSlug(project) === item.slug)!} />}
         </Directory>
       </div>
     </section>

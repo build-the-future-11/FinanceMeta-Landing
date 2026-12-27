@@ -2,7 +2,7 @@ import { applicationDestination } from './lib/application-routes';
 import { ReadingProvider, ReadingFeedback } from './reading-list';
 import type { ReactNode } from 'react';
 import { useEffect } from 'react';
-import { Breadcrumbs, Navbar, Footer } from './components';
+import { Breadcrumbs, Navbar, Footer } from './shell-components';
 import { aliases, getRoute, normalizePath } from './routes';
 import { trackLandingEvent } from './analytics';
 export type PageRenderer = (path: string, articleBody?: string) => ReactNode;

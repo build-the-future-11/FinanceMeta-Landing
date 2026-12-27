@@ -158,7 +158,9 @@ try {
               await page.getByRole('button', { name: 'Open navigation', exact: true }).click();
               const menu = page.getByRole('navigation', { name: 'Mobile navigation', exact: true });
               await expect(menu).toBeVisible();
-              await audit(page, `${name}/${width}/${theme}/open-menu`);
+              assert.equal(await page.locator('#mobile-menu').evaluate(element => getComputedStyle(element).opacity), '1',
+                'Reduced-motion navigation must open at full opacity');
+            await audit(page, `${name}/${width}/${theme}/open-menu`);
               await menu.getByRole('link').first().focus();
               await page.keyboard.press('Escape');
               await expect(menu).toHaveCount(0);

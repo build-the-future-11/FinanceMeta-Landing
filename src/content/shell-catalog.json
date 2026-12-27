@@ -1,0 +1,1247 @@
+{
+  "researchRoutes": [
+    {
+      "path": "/research/labs/quantitative-finance-asset-pricing",
+      "title": "Quantitative Finance & Asset Pricing",
+      "description": "Ask what survives the cost of being wrong."
+    },
+    {
+      "path": "/research/labs/financial-econometrics-causal-inference",
+      "title": "Financial Econometrics & Causal Inference",
+      "description": "A convincing explanation needs a credible counterfactual."
+    },
+    {
+      "path": "/research/labs/macro-monetary-financial-economics",
+      "title": "Macro, Monetary & Financial Economics",
+      "description": "Understand the economy as it was knowable at the time."
+    },
+    {
+      "path": "/research/labs/market-microstructure-financial-systems",
+      "title": "Market Microstructure & Financial Systems",
+      "description": "The mechanism matters as much as the model."
+    },
+    {
+      "path": "/research/labs/corporate-finance-private-markets",
+      "title": "Corporate Finance & Private Markets",
+      "description": "Make the assumptions behind a valuation inspectable."
+    },
+    {
+      "path": "/research/labs/machine-learning-for-finance",
+      "title": "Machine Learning for Finance",
+      "description": "When does a model learn structure, and when does it learn the test?"
+    },
+    {
+      "path": "/research/labs/behavioral-household-finance",
+      "title": "Behavioral & Household Finance",
+      "description": "Financial systems are experienced one decision at a time."
+    },
+    {
+      "path": "/research/projects/realitycheck",
+      "title": "RealityCheck",
+      "description": "Which quantitative strategies survive realistic assumptions and rigorous validation?"
+    },
+    {
+      "path": "/research/projects/causal-finance",
+      "title": "Causal Finance",
+      "description": "Which financial relationships remain credible under a defensible causal design?"
+    },
+    {
+      "path": "/research/projects/macrocast",
+      "title": "MacroCast",
+      "description": "How accurately can economic variables be forecast with information available at the time?"
+    },
+    {
+      "path": "/research/projects/market-frictions",
+      "title": "Market Frictions",
+      "description": "How much apparent performance disappears under realistic trading frictions?"
+    },
+    {
+      "path": "/research/projects/capitallab",
+      "title": "CapitalLab",
+      "description": "Which assumptions explain variation in modeled leveraged-buyout returns?"
+    },
+    {
+      "path": "/research/projects/finml-benchmark",
+      "title": "FinML Benchmark",
+      "description": "How much financial machine-learning performance survives temporal and distributional evaluation?"
+    },
+    {
+      "path": "/research/projects/finance-meta-global",
+      "title": "FinanceMeta Global evidence workspace",
+      "description": "How can research questions, methods, and claims stay connected to inspectable evidence?"
+    },
+    {
+      "path": "/research/projects/fi-jepa",
+      "title": "FI-JEPA / FinanceJEPA",
+      "description": "Do learned financial representations add information beyond strong simple baselines?"
+    },
+    {
+      "path": "/research/projects/eigen-jepa",
+      "title": "Eigen-JEPA: market geometry and regimes",
+      "description": "What can covariance structure and changing eigenspaces tell us about financial market regimes?"
+    },
+    {
+      "path": "/research/projects/eigenfinance",
+      "title": "Eigen-Finance",
+      "description": "What can spectral structure contribute to portfolio evaluation?"
+    },
+    {
+      "path": "/research/projects/lgwm",
+      "title": "LGWM: Liquidation Graph World Models",
+      "description": "How do leverage, liquidity and liquidation links propagate financial stress?"
+    },
+    {
+      "path": "/research/projects/finimmunity",
+      "title": "Finimmunity: financial resilience and recovery",
+      "description": "How do markets respond to shocks, recover, and develop persistent feedback loops?"
+    },
+    {
+      "path": "/research/projects/iy-ern",
+      "title": "Iy-ERN economics research network",
+      "description": "How can an economics research network make preprints and review status easier to inspect?"
+    },
+    {
+      "path": "/research/projects/portal",
+      "title": "Finance for All member platform",
+      "description": "How can learning, research participation, and community work share a useful member platform?"
+    },
+    {
+      "path": "/research/projects/inflation-observatory",
+      "title": "Student cost-of-living observatory",
+      "description": "How do transparent student price baskets compare with official inflation measures?"
+    },
+    {
+      "path": "/research/projects/digital-payments-access",
+      "title": "Digital payments, access, and reliability atlas",
+      "description": "When does payment adoption translate into reliable, safe, and meaningful financial access?"
+    },
+    {
+      "path": "/research/projects/youth-expectations-panel",
+      "title": "Youth economic expectations panel",
+      "description": "How do young people describe their economic expectations, and what can a careful sample establish?"
+    },
+    {
+      "path": "/research/projects/public-company-lab",
+      "title": "Open company and sector research lab",
+      "description": "How can source-led company analysis make valuation assumptions and falsifiers explicit?"
+    },
+    {
+      "path": "/research/projects/frem",
+      "title": "FREM",
+      "description": "Can episodic memory improve financial forecasts and allocation decisions?"
+    },
+    {
+      "path": "/research/projects/causal-alpha",
+      "title": "CAUSAL-ALPHA",
+      "description": "Which predictive signals survive a credible causal and temporal evaluation?"
+    },
+    {
+      "path": "/research/projects/meta-apen",
+      "title": "META-APEN",
+      "description": "How might adaptive episodic prediction represent changing financial systems?"
+    },
+    {
+      "path": "/research/projects/financebench",
+      "title": "FinanceBench",
+      "description": "How should financial models be compared under a common evaluation contract?"
+    },
+    {
+      "path": "/research/projects/market-data-integrity",
+      "title": "Market Data Integrity Toolkit",
+      "description": "Can a reproducible checker identify financial data faults before analysis begins?"
+    },
+    {
+      "path": "/research/projects/volatility-forecasting",
+      "title": "Volatility Forecasting",
+      "description": "Can a simple model improve five-day S&P 500 realized-volatility forecasts?"
+    },
+    {
+      "path": "/research/projects/regime-shift-detection",
+      "title": "Regime Shift Detection",
+      "description": "Which changes in financial time series indicate a regime shift?"
+    },
+    {
+      "path": "/research/projects/bayesian-strategy-selection",
+      "title": "Bayesian Strategy Selection",
+      "description": "How should uncertainty affect the selection and evaluation of financial strategies?"
+    },
+    {
+      "path": "/research/projects/financial-anomaly-detection",
+      "title": "Financial Anomaly Detection",
+      "description": "Which financial observations warrant closer investigation as potential anomalies?"
+    },
+    {
+      "path": "/research/projects/stochastic-financial-models",
+      "title": "Stochastic Financial Models",
+      "description": "Where do stochastic financial models fit observed data, and where do they fail?"
+    },
+    {
+      "path": "/research/projects/market-microstructure",
+      "title": "Market Microstructure",
+      "description": "How do order flow, spreads and liquidity shape market behavior?"
+    },
+    {
+      "path": "/research/projects/behavioral-finance",
+      "title": "Behavioral Finance",
+      "description": "How do beliefs and cognitive biases shape financial decisions?"
+    },
+    {
+      "path": "/research/projects/financial-inclusion-research",
+      "title": "Financial Inclusion Research",
+      "description": "What enables meaningful access to financial services?"
+    },
+    {
+      "path": "/research/projects/european-financial-opportunity-atlas",
+      "title": "European Financial Opportunity Atlas",
+      "description": "How can comparable data describe financial opportunities across Europe?"
+    },
+    {
+      "path": "/research/projects/transaction-cost-aware-backtesting",
+      "title": "Transaction-Cost-Aware Backtesting",
+      "description": "Which backtest conclusions survive realistic execution costs?"
+    },
+    {
+      "path": "/research/projects/portfolio-optimization",
+      "title": "Portfolio Optimization",
+      "description": "How do allocation methods trade off diversification, risk and implementation constraints?"
+    },
+    {
+      "path": "/research/projects/financial-literacy-impact",
+      "title": "Financial Literacy Impact Research",
+      "description": "What evidence would establish whether a financial-literacy intervention helps learners?"
+    },
+    {
+      "path": "/research/projects/qf-01-calm-trade",
+      "title": "CALM-Trade",
+      "description": "Trading abstention from return uncertainty and uncertain costs?"
+    },
+    {
+      "path": "/research/projects/qf-02-mind-factor",
+      "title": "MIND-Factor",
+      "description": "Missingness-aware dynamic factors under informative data gaps?"
+    },
+    {
+      "path": "/research/projects/qf-03-stable-cov",
+      "title": "STABLE-Cov",
+      "description": "Covariance shrinkage selected for portfolio stability?"
+    },
+    {
+      "path": "/research/projects/qf-04-harmony-vol",
+      "title": "HARMONY-Vol",
+      "description": "Coherent volatility forecasts across nested horizons?"
+    },
+    {
+      "path": "/research/projects/qf-05-marginal-stress",
+      "title": "MARGINAL-Stress",
+      "description": "Stress testing dependence while preserving marginal risk?"
+    },
+    {
+      "path": "/research/projects/qf-06-turn-tree",
+      "title": "TURN-Tree",
+      "description": "Rebalancing allocation trees with local turnover budgets?"
+    },
+    {
+      "path": "/research/projects/qf-07-clock-lag",
+      "title": "CLOCK-Lag",
+      "description": "Separating asynchronous sampling from true lead–lag effects?"
+    },
+    {
+      "path": "/research/projects/qf-08-curve-exec",
+      "title": "CURVE-Exec",
+      "description": "Robust execution when impact curvature is misspecified?"
+    },
+    {
+      "path": "/research/projects/qf-09-regime-excite",
+      "title": "REGIME-Excite",
+      "description": "Distinguishing self-excitation from unobserved activity regimes?"
+    },
+    {
+      "path": "/research/projects/qf-10-rift-impact",
+      "title": "RIFT-Impact",
+      "description": "Identifying market impact with randomized synthetic order perturbations?"
+    },
+    {
+      "path": "/research/projects/qf-11-tick-invariant",
+      "title": "TICK-Invariant",
+      "description": "Order-book representations invariant to price-unit changes?"
+    },
+    {
+      "path": "/research/projects/qf-12-rare-weight",
+      "title": "RARE-Weight",
+      "description": "Rare-crash scenario coverage with explicit importance weights?"
+    },
+    {
+      "path": "/research/projects/qf-13-switch-band",
+      "title": "SWITCH-Band",
+      "description": "Hysteresis for allocations under uncertain regime changes?"
+    },
+    {
+      "path": "/research/projects/qf-14-filter-risk",
+      "title": "FILTER-Risk",
+      "description": "Propagating covariance-filter uncertainty into risk budgets?"
+    },
+    {
+      "path": "/research/projects/qf-15-vintage-now",
+      "title": "VINTAGE-Now",
+      "description": "Macro nowcasting with uncertainty about data revisions?"
+    },
+    {
+      "path": "/research/projects/qf-16-arb-repair",
+      "title": "ARB-Repair",
+      "description": "Minimal option-price repair with uncertainty-weighted arbitrage constraints?"
+    },
+    {
+      "path": "/research/projects/qf-17-strike-id",
+      "title": "STRIKE-ID",
+      "description": "Adaptive strike selection for identifiable volatility surfaces?"
+    },
+    {
+      "path": "/research/projects/qf-18-price-envelope",
+      "title": "PRICE-Envelope",
+      "description": "Volatility surrogates that preserve price uncertainty?"
+    },
+    {
+      "path": "/research/projects/qf-19-spectral-residual",
+      "title": "SPECTRAL-Residual",
+      "description": "Testing incremental financial information in spectral reservoir residuals?"
+    },
+    {
+      "path": "/research/projects/qf-20-latent-track",
+      "title": "LATENT-Track",
+      "description": "Index tracking with delayed constituent information?"
+    },
+    {
+      "path": "/research/projects/qf-21-delay-net",
+      "title": "DELAY-Net",
+      "description": "Forecasting with uncertainty over cross-asset delays?"
+    },
+    {
+      "path": "/research/projects/qf-22-censor-vol",
+      "title": "CENSOR-Vol",
+      "description": "Volatility estimation when small trades are censored?"
+    },
+    {
+      "path": "/research/projects/qf-23-stress-pool",
+      "title": "STRESS-Pool",
+      "description": "Conditional covariance estimates from scarce stress observations?"
+    },
+    {
+      "path": "/research/projects/qf-24-outage-alloc",
+      "title": "OUTAGE-Alloc",
+      "description": "Allocation under correlated market-data outages?"
+    },
+    {
+      "path": "/research/projects/qf-25-chrono-cert",
+      "title": "CHRONO-Cert",
+      "description": "Timestamp lineage as a compositional leakage certificate?"
+    },
+    {
+      "path": "/research/projects/qf-26-select-test",
+      "title": "SELECT-Test",
+      "description": "Selection-adjusted evidence for dependent strategy families?"
+    },
+    {
+      "path": "/research/projects/qf-27-overlap-info",
+      "title": "OVERLAP-Info",
+      "description": "Effective information in overlapping financial labels?"
+    },
+    {
+      "path": "/research/projects/qf-28-cost-bounds",
+      "title": "COST-Bounds",
+      "description": "Partially identified performance under uncertain trading costs?"
+    },
+    {
+      "path": "/research/projects/qf-29-revision-bias",
+      "title": "REVISION-Bias",
+      "description": "Decomposing revision-induced forecast optimism?"
+    },
+    {
+      "path": "/research/projects/qf-30-budget-walk",
+      "title": "BUDGET-Walk",
+      "description": "Nested walk-forward model selection under finite research budgets?"
+    },
+    {
+      "path": "/research/projects/qf-31-e-finance",
+      "title": "E-Finance",
+      "description": "Sequential evidence for bounded financial research claims?"
+    },
+    {
+      "path": "/research/projects/qf-32-family-promote",
+      "title": "FAMILY-Promote",
+      "description": "Promotion rules for families of related strategies?"
+    },
+    {
+      "path": "/research/projects/qf-33-shift-atlas",
+      "title": "SHIFT-Atlas",
+      "description": "A mechanism-labelled benchmark for financial regime shifts?"
+    },
+    {
+      "path": "/research/projects/qf-34-support-ope",
+      "title": "SUPPORT-OPE",
+      "description": "Support-aware offline evaluation of execution policies?"
+    },
+    {
+      "path": "/research/projects/qf-35-discern-compute",
+      "title": "DISCERN-Compute",
+      "description": "Allocating research compute to discriminating financial experiments?"
+    },
+    {
+      "path": "/research/projects/qf-36-error-pool",
+      "title": "ERROR-Pool",
+      "description": "Pooling forecast signals by error dependence rather than raw correlation?"
+    },
+    {
+      "path": "/research/projects/qf-37-thresh-cal",
+      "title": "THRESH-Cal",
+      "description": "Calibration targeted to portfolio decision thresholds?"
+    },
+    {
+      "path": "/research/projects/qf-38-exit-bounds",
+      "title": "EXIT-Bounds",
+      "description": "Bounds on survivorship bias from partially observed asset exits?"
+    },
+    {
+      "path": "/research/projects/qf-39-anticipate-event",
+      "title": "ANTICIPATE-Event",
+      "description": "Event-study identification under anticipation and overlapping announcements?"
+    },
+    {
+      "path": "/research/projects/qf-40-regime-encompass",
+      "title": "REGIME-Encompass",
+      "description": "Conditional forecast encompassing for regime-dependent signals?"
+    },
+    {
+      "path": "/research/projects/qf-41-tail-proper",
+      "title": "TAIL-Proper",
+      "description": "Tail emphasis without breaking volatility-score validity?"
+    },
+    {
+      "path": "/research/projects/qf-42-clear-net",
+      "title": "CLEAR-Net",
+      "description": "Clearing-payment bounds from uncertain interbank networks?"
+    },
+    {
+      "path": "/research/projects/qf-43-clock-auction",
+      "title": "CLOCK-Auction",
+      "description": "Call-auction timing under heterogeneous order-arrival rates?"
+    },
+    {
+      "path": "/research/projects/qf-44-indicate-leak",
+      "title": "INDICATE-Leak",
+      "description": "Information leakage from indicative batch-auction prices?"
+    },
+    {
+      "path": "/research/projects/qf-45-lever-stability",
+      "title": "LEVER-Stability",
+      "description": "When leverage feedback crosses a stability threshold?"
+    },
+    {
+      "path": "/research/projects/qf-46-delay-disclosure",
+      "title": "DELAY-Disclosure",
+      "description": "Disclosure delays and the value of public market information?"
+    },
+    {
+      "path": "/research/projects/qf-47-margin-cascade",
+      "title": "MARGIN-Cascade",
+      "description": "Margin escalation as a coupled liquidity shock?"
+    },
+    {
+      "path": "/research/projects/qf-48-private-imbalance",
+      "title": "PRIVATE-Imbalance",
+      "description": "Privacy–price-discovery tradeoffs for auction imbalance release?"
+    },
+    {
+      "path": "/research/projects/budget-fwer",
+      "title": "BUDGET-FWER",
+      "description": "Dependence-aware researcher-budget stress test for financial backtests?"
+    },
+    {
+      "path": "/research/projects/bio-immunity",
+      "title": "Bio-Immunity",
+      "description": "What research scope belongs to the Bio-Immunity record?"
+    },
+    {
+      "path": "/research/projects/algorithmic-irr",
+      "title": "Algorithmic Stabilization of IRR",
+      "description": "How do macroeconomic and operating assumptions affect modeled commercial-real-estate returns?"
+    },
+    {
+      "path": "/research/projects/open-markets-lab",
+      "title": "Open Markets Lab / Challenge 001",
+      "description": "How can a bounded market-research challenge make its data and comparisons reproducible?"
+    },
+    {
+      "path": "/research/projects/fin-ml-cscr",
+      "title": "FIN-ML / CSCR",
+      "description": "Does the CSCR representation improve cross-sectional financial prediction beyond Ridge?"
+    },
+    {
+      "path": "/research/cohorts/realitycheck",
+      "title": "RealityCheck",
+      "description": "Which reported financial strategies survive rigorous real-world evaluation?"
+    },
+    {
+      "path": "/research/cohorts/causal-finance",
+      "title": "Causal Finance",
+      "description": "Which financial and economic relationships remain credible under a defensible causal design?"
+    },
+    {
+      "path": "/research/cohorts/macrocast",
+      "title": "MacroCast",
+      "description": "How accurately can economic variables be forecast using only information available at the prediction date?"
+    },
+    {
+      "path": "/research/cohorts/market-frictions",
+      "title": "Market Frictions",
+      "description": "How much apparent financial performance disappears under realistic market frictions?"
+    },
+    {
+      "path": "/research/cohorts/capitallab",
+      "title": "CapitalLab",
+      "description": "Which assumptions explain variation in modeled leveraged-buyout returns?"
+    },
+    {
+      "path": "/research/cohorts/finml-benchmark",
+      "title": "FinML Benchmark",
+      "description": "How much financial ML performance survives realistic temporal and distributional evaluation?"
+    },
+    {
+      "path": "/publications/financedebriefed/ipo-from-private-company-to-public-market",
+      "title": "The complete guide to an IPO",
+      "description": "An IPO is not just a stock-market debut. It is a months-long transfer of information, ownership, and risk between a private company and public investors."
+    },
+    {
+      "path": "/publications/financedebriefed/how-interest-rates-move-through-the-economy",
+      "title": "How interest rates move through the economy",
+      "description": "A policy-rate change is a starting signal. Banks, borrowers, investors, firms, and governments determine how far and how quickly it travels."
+    },
+    {
+      "path": "/publications/financedebriefed/upi-payments-and-the-economics-of-a-network",
+      "title": "UPI and the economics of a payment network",
+      "description": "The visible app is only the front door. A payment network is a layered institution built from standards, incentives, identity, dispute rules, and shared infrastructure."
+    },
+    {
+      "path": "/publications/financedebriefed/reading-an-economic-claim-without-getting-fooled",
+      "title": "How to read an economic claim without getting fooled",
+      "description": "Good economic reasoning starts by asking what was measured, compared with what, over which period, and what result would disprove the story."
+    },
+    {
+      "path": "/publications/financedebriefed/lower-inflation-does-not-mean-lower-prices",
+      "title": "Why lower inflation does not mean lower prices",
+      "description": "Inflation can fall while your weekly shop gets more expensive. The missing distinction is between how high prices are and how quickly they are rising."
+    },
+    {
+      "path": "/publications/financedebriefed/why-bond-prices-fall-when-yields-rise",
+      "title": "Why bond prices fall when yields rise",
+      "description": "A bond can keep paying exactly the same coupon while its market price falls. The changing price is how an old promise competes with new interest rates."
+    },
+    {
+      "path": "/publications/financedebriefed/how-a-profitable-company-runs-short-of-cash",
+      "title": "How a profitable company can run short of cash",
+      "description": "Profit records economic activity under accounting rules. Cash determines whether the next payment can be made. A growing business can have one and run short of the other."
+    },
+    {
+      "path": "/publications/financedebriefed/what-a-weaker-currency-changes",
+      "title": "What a weaker currency changes",
+      "description": "A weaker currency changes the price of crossing a border. Who benefits depends on what they buy, what they sell and which currency their contracts use."
+    },
+    {
+      "path": "/publications/financedebriefed/a-stock-split-does-not-make-a-company-cheaper",
+      "title": "A stock split does not make a company cheaper",
+      "description": "More shares at a lower price can represent exactly the same ownership. Follow the numerator and denominator before calling a stock split a bargain."
+    },
+    {
+      "path": "/publications/financedebriefed/a-rising-stock-index-is-not-the-whole-economy",
+      "title": "Why a rising stock index is not the whole economy",
+      "description": "An index compresses selected market prices into one number. To understand what it says, inspect the companies, weights and return convention behind it."
+    }
+  ],
+  "readingCatalog": [
+    {
+      "href": "/research/projects/realitycheck",
+      "title": "RealityCheck",
+      "description": "Which quantitative strategies survive realistic assumptions and rigorous validation?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/causal-finance",
+      "title": "Causal Finance",
+      "description": "Which financial relationships remain credible under a defensible causal design?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/macrocast",
+      "title": "MacroCast",
+      "description": "How accurately can economic variables be forecast with information available at the time?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/market-frictions",
+      "title": "Market Frictions",
+      "description": "How much apparent performance disappears under realistic trading frictions?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/capitallab",
+      "title": "CapitalLab",
+      "description": "Which assumptions explain variation in modeled leveraged-buyout returns?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/finml-benchmark",
+      "title": "FinML Benchmark",
+      "description": "How much financial machine-learning performance survives temporal and distributional evaluation?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/finance-meta-global",
+      "title": "FinanceMeta Global evidence workspace",
+      "description": "How can research questions, methods, and claims stay connected to inspectable evidence?",
+      "type": "Research record",
+      "detail": "Repository available"
+    },
+    {
+      "href": "/research/projects/fi-jepa",
+      "title": "FI-JEPA / FinanceJEPA",
+      "description": "Do learned financial representations add information beyond strong simple baselines?",
+      "type": "Research record",
+      "detail": "Development results"
+    },
+    {
+      "href": "/research/projects/eigen-jepa",
+      "title": "Eigen-JEPA: market geometry and regimes",
+      "description": "What can covariance structure and changing eigenspaces tell us about financial market regimes?",
+      "type": "Research record",
+      "detail": "Repository available"
+    },
+    {
+      "href": "/research/projects/eigenfinance",
+      "title": "Eigen-Finance",
+      "description": "What can spectral structure contribute to portfolio evaluation?",
+      "type": "Research record",
+      "detail": "Archived"
+    },
+    {
+      "href": "/research/projects/lgwm",
+      "title": "LGWM: Liquidation Graph World Models",
+      "description": "How do leverage, liquidity and liquidation links propagate financial stress?",
+      "type": "Research record",
+      "detail": "Paused"
+    },
+    {
+      "href": "/research/projects/finimmunity",
+      "title": "Finimmunity: financial resilience and recovery",
+      "description": "How do markets respond to shocks, recover, and develop persistent feedback loops?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/iy-ern",
+      "title": "Iy-ERN economics research network",
+      "description": "How can an economics research network make preprints and review status easier to inspect?",
+      "type": "Research record",
+      "detail": "Repository available"
+    },
+    {
+      "href": "/research/projects/portal",
+      "title": "Finance for All member platform",
+      "description": "How can learning, research participation, and community work share a useful member platform?",
+      "type": "Research record",
+      "detail": "Repository available"
+    },
+    {
+      "href": "/research/projects/inflation-observatory",
+      "title": "Student cost-of-living observatory",
+      "description": "How do transparent student price baskets compare with official inflation measures?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/digital-payments-access",
+      "title": "Digital payments, access, and reliability atlas",
+      "description": "When does payment adoption translate into reliable, safe, and meaningful financial access?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/youth-expectations-panel",
+      "title": "Youth economic expectations panel",
+      "description": "How do young people describe their economic expectations, and what can a careful sample establish?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/public-company-lab",
+      "title": "Open company and sector research lab",
+      "description": "How can source-led company analysis make valuation assumptions and falsifiers explicit?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/frem",
+      "title": "FREM",
+      "description": "Can episodic memory improve financial forecasts and allocation decisions?",
+      "type": "Research record",
+      "detail": "Development results"
+    },
+    {
+      "href": "/research/projects/causal-alpha",
+      "title": "CAUSAL-ALPHA",
+      "description": "Which predictive signals survive a credible causal and temporal evaluation?",
+      "type": "Research record",
+      "detail": "Development results"
+    },
+    {
+      "href": "/research/projects/meta-apen",
+      "title": "META-APEN",
+      "description": "How might adaptive episodic prediction represent changing financial systems?",
+      "type": "Research record",
+      "detail": "Scope unverified"
+    },
+    {
+      "href": "/research/projects/financebench",
+      "title": "FinanceBench",
+      "description": "How should financial models be compared under a common evaluation contract?",
+      "type": "Research record",
+      "detail": "Scope unverified"
+    },
+    {
+      "href": "/research/projects/market-data-integrity",
+      "title": "Market Data Integrity Toolkit",
+      "description": "Can a reproducible checker identify financial data faults before analysis begins?",
+      "type": "Research record",
+      "detail": "Software prototype"
+    },
+    {
+      "href": "/research/projects/volatility-forecasting",
+      "title": "Volatility Forecasting",
+      "description": "Can a simple model improve five-day S&P 500 realized-volatility forecasts?",
+      "type": "Research record",
+      "detail": "Scope unverified"
+    },
+    {
+      "href": "/research/projects/regime-shift-detection",
+      "title": "Regime Shift Detection",
+      "description": "Which changes in financial time series indicate a regime shift?",
+      "type": "Research record",
+      "detail": "Research direction"
+    },
+    {
+      "href": "/research/projects/bayesian-strategy-selection",
+      "title": "Bayesian Strategy Selection",
+      "description": "How should uncertainty affect the selection and evaluation of financial strategies?",
+      "type": "Research record",
+      "detail": "Research direction"
+    },
+    {
+      "href": "/research/projects/financial-anomaly-detection",
+      "title": "Financial Anomaly Detection",
+      "description": "Which financial observations warrant closer investigation as potential anomalies?",
+      "type": "Research record",
+      "detail": "Research direction"
+    },
+    {
+      "href": "/research/projects/stochastic-financial-models",
+      "title": "Stochastic Financial Models",
+      "description": "Where do stochastic financial models fit observed data, and where do they fail?",
+      "type": "Research record",
+      "detail": "Research direction"
+    },
+    {
+      "href": "/research/projects/market-microstructure",
+      "title": "Market Microstructure",
+      "description": "How do order flow, spreads and liquidity shape market behavior?",
+      "type": "Research record",
+      "detail": "Research direction"
+    },
+    {
+      "href": "/research/projects/behavioral-finance",
+      "title": "Behavioral Finance",
+      "description": "How do beliefs and cognitive biases shape financial decisions?",
+      "type": "Research record",
+      "detail": "Research direction"
+    },
+    {
+      "href": "/research/projects/financial-inclusion-research",
+      "title": "Financial Inclusion Research",
+      "description": "What enables meaningful access to financial services?",
+      "type": "Research record",
+      "detail": "Research direction"
+    },
+    {
+      "href": "/research/projects/european-financial-opportunity-atlas",
+      "title": "European Financial Opportunity Atlas",
+      "description": "How can comparable data describe financial opportunities across Europe?",
+      "type": "Research record",
+      "detail": "Research direction"
+    },
+    {
+      "href": "/research/projects/transaction-cost-aware-backtesting",
+      "title": "Transaction-Cost-Aware Backtesting",
+      "description": "Which backtest conclusions survive realistic execution costs?",
+      "type": "Research record",
+      "detail": "Research direction"
+    },
+    {
+      "href": "/research/projects/portfolio-optimization",
+      "title": "Portfolio Optimization",
+      "description": "How do allocation methods trade off diversification, risk and implementation constraints?",
+      "type": "Research record",
+      "detail": "Research direction"
+    },
+    {
+      "href": "/research/projects/financial-literacy-impact",
+      "title": "Financial Literacy Impact Research",
+      "description": "What evidence would establish whether a financial-literacy intervention helps learners?",
+      "type": "Research record",
+      "detail": "Research direction"
+    },
+    {
+      "href": "/research/projects/qf-01-calm-trade",
+      "title": "CALM-Trade",
+      "description": "Trading abstention from return uncertainty and uncertain costs?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-02-mind-factor",
+      "title": "MIND-Factor",
+      "description": "Missingness-aware dynamic factors under informative data gaps?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-03-stable-cov",
+      "title": "STABLE-Cov",
+      "description": "Covariance shrinkage selected for portfolio stability?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-04-harmony-vol",
+      "title": "HARMONY-Vol",
+      "description": "Coherent volatility forecasts across nested horizons?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-05-marginal-stress",
+      "title": "MARGINAL-Stress",
+      "description": "Stress testing dependence while preserving marginal risk?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-06-turn-tree",
+      "title": "TURN-Tree",
+      "description": "Rebalancing allocation trees with local turnover budgets?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-07-clock-lag",
+      "title": "CLOCK-Lag",
+      "description": "Separating asynchronous sampling from true lead–lag effects?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-08-curve-exec",
+      "title": "CURVE-Exec",
+      "description": "Robust execution when impact curvature is misspecified?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-09-regime-excite",
+      "title": "REGIME-Excite",
+      "description": "Distinguishing self-excitation from unobserved activity regimes?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-10-rift-impact",
+      "title": "RIFT-Impact",
+      "description": "Identifying market impact with randomized synthetic order perturbations?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-11-tick-invariant",
+      "title": "TICK-Invariant",
+      "description": "Order-book representations invariant to price-unit changes?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-12-rare-weight",
+      "title": "RARE-Weight",
+      "description": "Rare-crash scenario coverage with explicit importance weights?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-13-switch-band",
+      "title": "SWITCH-Band",
+      "description": "Hysteresis for allocations under uncertain regime changes?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-14-filter-risk",
+      "title": "FILTER-Risk",
+      "description": "Propagating covariance-filter uncertainty into risk budgets?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-15-vintage-now",
+      "title": "VINTAGE-Now",
+      "description": "Macro nowcasting with uncertainty about data revisions?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-16-arb-repair",
+      "title": "ARB-Repair",
+      "description": "Minimal option-price repair with uncertainty-weighted arbitrage constraints?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-17-strike-id",
+      "title": "STRIKE-ID",
+      "description": "Adaptive strike selection for identifiable volatility surfaces?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-18-price-envelope",
+      "title": "PRICE-Envelope",
+      "description": "Volatility surrogates that preserve price uncertainty?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-19-spectral-residual",
+      "title": "SPECTRAL-Residual",
+      "description": "Testing incremental financial information in spectral reservoir residuals?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-20-latent-track",
+      "title": "LATENT-Track",
+      "description": "Index tracking with delayed constituent information?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-21-delay-net",
+      "title": "DELAY-Net",
+      "description": "Forecasting with uncertainty over cross-asset delays?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-22-censor-vol",
+      "title": "CENSOR-Vol",
+      "description": "Volatility estimation when small trades are censored?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-23-stress-pool",
+      "title": "STRESS-Pool",
+      "description": "Conditional covariance estimates from scarce stress observations?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-24-outage-alloc",
+      "title": "OUTAGE-Alloc",
+      "description": "Allocation under correlated market-data outages?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-25-chrono-cert",
+      "title": "CHRONO-Cert",
+      "description": "Timestamp lineage as a compositional leakage certificate?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-26-select-test",
+      "title": "SELECT-Test",
+      "description": "Selection-adjusted evidence for dependent strategy families?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-27-overlap-info",
+      "title": "OVERLAP-Info",
+      "description": "Effective information in overlapping financial labels?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-28-cost-bounds",
+      "title": "COST-Bounds",
+      "description": "Partially identified performance under uncertain trading costs?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-29-revision-bias",
+      "title": "REVISION-Bias",
+      "description": "Decomposing revision-induced forecast optimism?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-30-budget-walk",
+      "title": "BUDGET-Walk",
+      "description": "Nested walk-forward model selection under finite research budgets?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-31-e-finance",
+      "title": "E-Finance",
+      "description": "Sequential evidence for bounded financial research claims?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-32-family-promote",
+      "title": "FAMILY-Promote",
+      "description": "Promotion rules for families of related strategies?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-33-shift-atlas",
+      "title": "SHIFT-Atlas",
+      "description": "A mechanism-labelled benchmark for financial regime shifts?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-34-support-ope",
+      "title": "SUPPORT-OPE",
+      "description": "Support-aware offline evaluation of execution policies?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-35-discern-compute",
+      "title": "DISCERN-Compute",
+      "description": "Allocating research compute to discriminating financial experiments?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-36-error-pool",
+      "title": "ERROR-Pool",
+      "description": "Pooling forecast signals by error dependence rather than raw correlation?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-37-thresh-cal",
+      "title": "THRESH-Cal",
+      "description": "Calibration targeted to portfolio decision thresholds?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-38-exit-bounds",
+      "title": "EXIT-Bounds",
+      "description": "Bounds on survivorship bias from partially observed asset exits?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-39-anticipate-event",
+      "title": "ANTICIPATE-Event",
+      "description": "Event-study identification under anticipation and overlapping announcements?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-40-regime-encompass",
+      "title": "REGIME-Encompass",
+      "description": "Conditional forecast encompassing for regime-dependent signals?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-41-tail-proper",
+      "title": "TAIL-Proper",
+      "description": "Tail emphasis without breaking volatility-score validity?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-42-clear-net",
+      "title": "CLEAR-Net",
+      "description": "Clearing-payment bounds from uncertain interbank networks?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-43-clock-auction",
+      "title": "CLOCK-Auction",
+      "description": "Call-auction timing under heterogeneous order-arrival rates?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-44-indicate-leak",
+      "title": "INDICATE-Leak",
+      "description": "Information leakage from indicative batch-auction prices?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-45-lever-stability",
+      "title": "LEVER-Stability",
+      "description": "When leverage feedback crosses a stability threshold?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-46-delay-disclosure",
+      "title": "DELAY-Disclosure",
+      "description": "Disclosure delays and the value of public market information?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-47-margin-cascade",
+      "title": "MARGIN-Cascade",
+      "description": "Margin escalation as a coupled liquidity shock?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/qf-48-private-imbalance",
+      "title": "PRIVATE-Imbalance",
+      "description": "Privacy–price-discovery tradeoffs for auction imbalance release?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/budget-fwer",
+      "title": "BUDGET-FWER",
+      "description": "Dependence-aware researcher-budget stress test for financial backtests?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/bio-immunity",
+      "title": "Bio-Immunity",
+      "description": "What research scope belongs to the Bio-Immunity record?",
+      "type": "Research record",
+      "detail": "Scope unverified"
+    },
+    {
+      "href": "/research/projects/algorithmic-irr",
+      "title": "Algorithmic Stabilization of IRR",
+      "description": "How do macroeconomic and operating assumptions affect modeled commercial-real-estate returns?",
+      "type": "Research record",
+      "detail": "Scope unverified"
+    },
+    {
+      "href": "/research/projects/open-markets-lab",
+      "title": "Open Markets Lab / Challenge 001",
+      "description": "How can a bounded market-research challenge make its data and comparisons reproducible?",
+      "type": "Research record",
+      "detail": "Proposed"
+    },
+    {
+      "href": "/research/projects/fin-ml-cscr",
+      "title": "FIN-ML / CSCR",
+      "description": "Does the CSCR representation improve cross-sectional financial prediction beyond Ridge?",
+      "type": "Research record",
+      "detail": "Development results"
+    },
+    {
+      "href": "/publications/financedebriefed/ipo-from-private-company-to-public-market",
+      "title": "The complete guide to an IPO",
+      "description": "An IPO is not just a stock-market debut. It is a months-long transfer of information, ownership, and risk between a private company and public investors.",
+      "type": "Explainer",
+      "detail": "5 min read"
+    },
+    {
+      "href": "/publications/financedebriefed/how-interest-rates-move-through-the-economy",
+      "title": "How interest rates move through the economy",
+      "description": "A policy-rate change is a starting signal. Banks, borrowers, investors, firms, and governments determine how far and how quickly it travels.",
+      "type": "Explainer",
+      "detail": "6 min read"
+    },
+    {
+      "href": "/publications/financedebriefed/upi-payments-and-the-economics-of-a-network",
+      "title": "UPI and the economics of a payment network",
+      "description": "The visible app is only the front door. A payment network is a layered institution built from standards, incentives, identity, dispute rules, and shared infrastructure.",
+      "type": "Explainer",
+      "detail": "5 min read"
+    },
+    {
+      "href": "/publications/financedebriefed/reading-an-economic-claim-without-getting-fooled",
+      "title": "How to read an economic claim without getting fooled",
+      "description": "Good economic reasoning starts by asking what was measured, compared with what, over which period, and what result would disprove the story.",
+      "type": "Explainer",
+      "detail": "5 min read"
+    },
+    {
+      "href": "/publications/financedebriefed/lower-inflation-does-not-mean-lower-prices",
+      "title": "Why lower inflation does not mean lower prices",
+      "description": "Inflation can fall while your weekly shop gets more expensive. The missing distinction is between how high prices are and how quickly they are rising.",
+      "type": "Explainer",
+      "detail": "6 min read"
+    },
+    {
+      "href": "/publications/financedebriefed/why-bond-prices-fall-when-yields-rise",
+      "title": "Why bond prices fall when yields rise",
+      "description": "A bond can keep paying exactly the same coupon while its market price falls. The changing price is how an old promise competes with new interest rates.",
+      "type": "Explainer",
+      "detail": "5 min read"
+    },
+    {
+      "href": "/publications/financedebriefed/how-a-profitable-company-runs-short-of-cash",
+      "title": "How a profitable company can run short of cash",
+      "description": "Profit records economic activity under accounting rules. Cash determines whether the next payment can be made. A growing business can have one and run short of the other.",
+      "type": "Explainer",
+      "detail": "6 min read"
+    },
+    {
+      "href": "/publications/financedebriefed/what-a-weaker-currency-changes",
+      "title": "What a weaker currency changes",
+      "description": "A weaker currency changes the price of crossing a border. Who benefits depends on what they buy, what they sell and which currency their contracts use.",
+      "type": "Explainer",
+      "detail": "5 min read"
+    },
+    {
+      "href": "/publications/financedebriefed/a-stock-split-does-not-make-a-company-cheaper",
+      "title": "A stock split does not make a company cheaper",
+      "description": "More shares at a lower price can represent exactly the same ownership. Follow the numerator and denominator before calling a stock split a bargain.",
+      "type": "Explainer",
+      "detail": "6 min read"
+    },
+    {
+      "href": "/publications/financedebriefed/a-rising-stock-index-is-not-the-whole-economy",
+      "title": "Why a rising stock index is not the whole economy",
+      "description": "An index compresses selected market prices into one number. To understand what it says, inspect the companies, weights and return convention behind it.",
+      "type": "Explainer",
+      "detail": "6 min read"
+    }
+  ]
+}

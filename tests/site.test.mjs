@@ -16,8 +16,8 @@ test('canonical origins reject local addresses, credentials and accidental paths
  for(const value of ['http://financemeta.org','https://localhost','https://127.0.0.1','https://[::1]','https://user:password@financemeta.org','https://financemeta.org/path','https://financemeta.org/?query=1','https://financemeta.org/#fragment'])assert.throws(()=>publicSiteOrigin(value));
 });
 
-test('all 203 public routes have unique paths and emitted files',()=>{
- assert.equal(routes.length,203);assert.equal(publicPaths.size,routes.length);
+test('all public routes have unique paths and emitted files',()=>{
+ assert.equal(routes.length,405);assert.equal(publicPaths.size,routes.length);
  for(const route of routes)assert.ok(htmlFor(route.path).includes('<title>'),route.path);
 });
 test('all public pages contain one H1 and meaningful metadata before JavaScript runs',()=>{
@@ -44,7 +44,7 @@ test('every rendered internal link resolves to a route, alias, fragment, or real
  assert.deepEqual(failures,[]);
 });
 test('lab, cohort, and project relations retain complete denominators',()=>{
- assert.equal(labs.length,7);assert.equal(cohorts.length,6);assert.equal(projects.length,18);
+ assert.equal(labs.length,7);assert.equal(cohorts.length,6);assert.equal(projects.length,88);
  for(const p of projects){assert.ok(labs.some(l=>l.slug===p.lab),p.slug);if(p.cohort)assert.ok(cohorts.some(c=>c.slug===p.cohort));assert.ok(p.results&&p.limitations&&p.evidence);}
  for(const c of cohorts){assert.equal(c.status,'Upcoming');assert.match(c.applicationStatus,/Proposed/);assert.ok(c.methods.length&&c.output.length);}
  assert.ok(projects.every(p=>!['Active','Published','Completed'].includes(p.status)));
@@ -52,10 +52,10 @@ test('lab, cohort, and project relations retain complete denominators',()=>{
 test('the complete FinanceMeta portfolio has one public control page per canonical record',()=>{
  assert.equal(portfolioProjects.length,48);
  assert.deepEqual(portfolioProjects.map(p=>p.id),Array.from({length:48},(_,i)=>`F4A-${String(i+1).padStart(2,'0')}`));
- assert.match(htmlFor('/projects'),/48(?:<!-- -->)? of (?:<!-- -->)?48(?:<!-- -->)? (?:<!-- -->)?entries/);
- assert.match(htmlFor('/projects'),/Planning and execution-control registry/);
+ assert.match(textFor('/projects'),/136 of 136 entries/);
+ assert.match(textFor('/projects'),/Entries are not a count of distinct completed studies/);
  assert.match(htmlFor('/projects'),/class="portfolio-masthead"/);
- assert.equal((htmlFor('/projects').match(/class="portfolio-record-row"/g)||[]).length,48);
+ assert.equal((htmlFor('/projects').match(/class="portfolio-record-row"/g)||[]).length,136);
  for(const p of portfolioProjects){
   const path=`/projects/${p.id.toLowerCase()}`;const html=textFor(path);
   assert.ok(html.includes(p.project),path);assert.ok(html.includes(p.decision),path);assert.ok(html.includes(p.activation_gate),path);
@@ -74,7 +74,7 @@ test('no invented publication, episode, event, or chapter output is shown',()=>{
  assert.match(htmlFor('/events'),/No scheduled event was verified/);
  assert.match(htmlFor('/events/calendar'),/No confirmed upcoming sessions/);
  assert.match(htmlFor('/network/chapters'),/No verified operating chapters/);
- assert.match(htmlFor('/research/projects/fi-jepa'),/no real-market performance claim/i);
+ assert.match(textFor('/research/projects/fi-jepa'),/do not establish financial-market efficacy/i);
 });
 test('published resource downloads exist and unsafe protocols are absent',()=>{
  for(const r of resources.filter(r=>r.href.startsWith('/resources/')))assert.ok(existsSync('dist'+r.href));

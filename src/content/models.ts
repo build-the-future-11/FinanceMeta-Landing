@@ -1,4 +1,4 @@
-export type ProjectStatus = 'Repository available' | 'Proposal' | 'Proposed' | 'Preregistered' | 'Replication' | 'Recruiting' | 'Active' | 'Analysis' | 'Writing' | 'Under Review' | 'Published' | 'Completed' | 'Archived';
+export type ProjectStatus = 'Repository available' | 'Proposal' | 'Proposed' | 'Research direction' | 'Scope unverified' | 'Development results' | 'Software prototype' | 'Paused' | 'Preregistered' | 'Replication' | 'Recruiting' | 'Active' | 'Analysis' | 'Writing' | 'Under Review' | 'Published' | 'Completed' | 'Archived';
 export interface ResearchProtocol { hypothesis: string; baseline: string; evaluation: string; reproducibility: string; references: {label:string;url:string}[]; status: 'Draft' | 'Frozen'; frozenAt?: string; artifact?: string }
 export interface CurriculumStage { title: string; work: string; deliverable: string }
 export interface CohortCurriculum { track: string; workload: string; selection: string; stages: CurriculumStage[]; intakeCall: string }

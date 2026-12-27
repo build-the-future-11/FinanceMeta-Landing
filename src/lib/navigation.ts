@@ -19,7 +19,7 @@ export const navigationGroups: readonly NavigationGroup[] = [
     ['Community', '/network'], ['Events', '/events'], ['Podcast', '/podcast'],
   ] },
   { label: 'About', href: '/about', links: [
-    ['Our purpose', '/about'], ['People', '/about/team'], ['Contact', '/about/contact'],
+    ['Our purpose', '/about'], ['2026 archive', '/archive'], ['People', '/about/team'], ['Contact', '/about/contact'],
     ['Union Project', '/union'], ['Privacy', '/privacy'], ['Participation', '/participation'],
   ] },
 ];
@@ -33,7 +33,7 @@ export function navigationForPath(path: string): NavigationGroup | undefined {
     ['/learn', '/open', '/markets', '/publications/financedebriefed', '/reading-list', '/finance-for-all'],
     ['/research', '/projects', '/labs', '/publications', '/studio'],
     ['/join', '/apply', '/programs', '/network', '/events', '/podcast', '/media', '/challenges', '/ventures'],
-    ['/about', '/union', '/privacy', '/participation', '/signin'],
+    ['/about', '/archive', '/union', '/privacy', '/participation', '/signin'],
   ];
   const index = categories.findIndex(prefixes => prefixes.some(prefix => within(normalized, prefix)));
   return index < 0 ? undefined : navigationGroups[index];

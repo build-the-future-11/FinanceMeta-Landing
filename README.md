@@ -79,3 +79,11 @@ After reviewed changes are committed, run `npm run release:check` from a clean c
 Release builds reject modified, staged, and untracked files and mismatched declared SHAs.
 A source archive requires `SOURCE_SHA` or `VERCEL_GIT_COMMIT_SHA`; a GitHub event SHA
 alone cannot identify its contents. A local build is not proof of a production deployment.
+
+## Public project catalog
+
+The December 2026 update links 88 research/tool records and the separate 48-record program portfolio. These 136 entries include related plans and must not be presented as 136 distinct or completed studies. The 49 recovered quantitative proposals remain marked Proposed and not evaluated. Retained development results, software prototypes, archived concepts and unresolved scopes have separate labels.
+
+The public snapshots contain only project names, questions, topics, status and public routes. They exclude private evidence paths, contact information and private repository links. FinanceMeta owns the full briefs; the portal and IYERN display the same public snapshot. Research evidence and independent validation remain separate from website checks.
+
+Update `src/content/project-updates.json`, run `npm run build:dev`, then `node scripts/export-project-catalog.mjs`. Copy `src/content/public-project-catalog.json` unchanged into the two landing-page explorers. `prepare-content.mjs` regenerates the lightweight navigation and saved-reading summaries before builds. `npm run check:local` verifies routes, source boundaries, accessibility contracts, filters and the shared JavaScript budget.

@@ -1,6 +1,7 @@
+import { archiveRoutes } from './content/archive-routes';
 import { networkRoutes } from './content/network-routes';
 import { learningTracks } from './content/learning';
-import { labs, projects, cohorts, publications, publicationPath, episodes, events, people, chapters } from './content/research';
+import { researchRoutes } from './content/shell-catalog.json';
 import { programs } from './content/programs';
 export type RouteRecord={path:string;title:string;description:string};
 const fixed: [string,string,string][] = [
@@ -25,7 +26,7 @@ const fixed: [string,string,string][] = [
  ['/network/chapters/start','Start a chapter','Chapter requirements, governance and proposal process.'],
  ['/','Open financial research and education','Finance4All connects financial knowledge, open research and programs within the FinanceMeta network.'],
  ['/research','Research','Explore FinanceMeta research labs, projects, cohorts, methods, and open research infrastructure.'],
- ['/projects','All FinanceMeta projects','Search all 48 FinanceMeta portfolio records by wave, state, and evidence boundary.'],
+ ['/projects','All FinanceMeta projects','Search research, tools and the 48-record program portfolio by topic, collection and status.'],
  ['/research/labs','Research labs','Seven research agendas across finance, economics, and machine learning.'],
  ['/research/projects','Research projects','Search the FinanceMeta research index by lab, status, method, and topic.'],
  ['/research/cohorts','Research cohorts','Explore six proposed flagship research cohorts and existing application paths.'],
@@ -65,7 +66,7 @@ const fixed: [string,string,string][] = [
  ['/finance-for-all','Finance for All','The financial-education initiative within FinanceMeta.'],
 ];
 const portfolioRoutes:RouteRecord[]=Array.from({length:48},(_,index)=>{const id=`F4A-${String(index+1).padStart(2,'0')}`;return {path:`/projects/${id.toLowerCase()}`,title:`FinanceMeta project ${id}`,description:'FinanceMeta portfolio planning and execution-control record.'};});
-export const routes:RouteRecord[]=[...networkRoutes,{path:'/events/calendar',title:'Confirmed event calendar',description:'Confirmed events and their announced dates.'},...learningTracks.map(t=>({path:'/learn/'+t.slug,title:t.title,description:t.description})),...episodes.map(e=>({path:`/podcast/${e.slug}`,title:e.title,description:e.summary})),...events.map(e=>({path:`/events/${e.slug}`,title:e.title,description:e.description})),...people.map(p=>({path:`/about/team/${p.slug}`,title:p.name,description:p.bio})),...chapters.map(c=>({path:`/network/chapters/${c.slug}`,title:c.name,description:c.location})),...fixed.map(([path,title,description])=>({path,title,description})),...portfolioRoutes,...labs.map(l=>({path:`/research/labs/${l.slug}`,title:l.title,description:l.thesis})),...projects.map(p=>({path:`/research/projects/${p.slug}`,title:p.name,description:p.question})),...cohorts.map(c=>({path:`/research/cohorts/${c.slug}`,title:c.title,description:c.question})),...publications.map(p=>({path:publicationPath(p),title:p.title,description:p.abstract})),...programs.map(p=>({path:`/${p.slug}`,title:p.title,description:p.summary}))];
+export const routes:RouteRecord[]=[...archiveRoutes,...networkRoutes,{path:'/events/calendar',title:'Confirmed event calendar',description:'Confirmed events and their announced dates.'},...learningTracks.map(t=>({path:'/learn/'+t.slug,title:t.title,description:t.description})),...fixed.map(([path,title,description])=>({path,title,description})),...portfolioRoutes,...researchRoutes,...programs.map(p=>({path:`/${p.slug}`,title:p.title,description:p.summary}))];
 export const aliases:Record<string,string>={'/fellowship':'/research/fellowship','/sister':'/research/sister','/fintech-studio':'/studio','/zenipath':'/studio/zenipath','/financedebriefed':'/publications/financedebriefed','/iyerj':'/publications/iyerj','/community':'/network/community','/chapters':'/network/chapters','/learn/debriefs':'/publications/financedebriefed','/learn/five-foundations':'/finance-for-all','/evidence':'/research/standards'};
 export const normalizePath=(path:string)=>path.replace(/\/+$/,'')||'/';
 export const getRoute=(path:string)=>routes.find(r=>r.path===normalizePath(path));

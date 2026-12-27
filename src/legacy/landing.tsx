@@ -188,7 +188,7 @@ export function App() {
         </div>
         <AnimatePresence>
           {menuOpen && (
-            <motion.nav id="mobile-menu" className="mobile-menu" initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: "auto" }} exit={{ opacity: 0, height: 0 }} aria-label="Mobile navigation">
+            <motion.nav id="mobile-menu" className="mobile-menu" initial={prefersReducedMotion ? false : { opacity: 0, height: 0 }} animate={{ opacity: 1, height: "auto" }} exit={prefersReducedMotion ? undefined : { opacity: 0, height: 0 }} transition={{ duration: prefersReducedMotion ? 0 : .2 }} aria-label="Mobile navigation">
               {[ ["Programs", "#programs"], ["Schools & clubs", "#schools"], ["Finance Meta", "#meta"], ["Evidence", "#standard"] ].map(([label, href]) => <a key={href} href={href} onClick={() => setMenuOpen(false)}>{label}<Arrow /></a>)}
             </motion.nav>
           )}

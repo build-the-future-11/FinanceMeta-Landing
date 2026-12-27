@@ -49,3 +49,6 @@ jobs:
       - name: Verify Finance for All browser acceptance
         timeout-minutes: 5
         run: node scripts/verify-financeforall-browser.mjs
+      - name: Verify institutional archive interactions and accessibility
+        timeout-minutes: 5
+        run: node scripts/verify-archive-browser.mjs

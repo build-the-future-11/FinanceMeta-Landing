@@ -1,6 +1,7 @@
 import type { Lab, Cohort, Project, Publication, Episode, ResearchEvent, Chapter, Person, Resource } from './models';
 import { legacyProjects } from './legacy-catalog';
 import editorialExplainers from './editorial-index.json';
+import projectUpdates from './project-updates.json';
 
 export const labs: Lab[] = [
   { slug:'quantitative-finance-asset-pricing', number:'01', title:'Quantitative Finance & Asset Pricing', short:'Quantitative finance', thesis:'Ask what survives the cost of being wrong.', description:'Study the sources of returns, how portfolios take risk, and which apparent anomalies survive a careful attempt to disprove them. The research agenda puts realistic implementation beside statistical evidence.', themes:['Asset pricing','Systematic strategies','Portfolio construction','Factor models','Risk premia','Volatility','Anomalies','Robustness','Transaction costs'], methods:['Walk-forward evaluation','Factor models','Sensitivity analysis'], tools:['Versioned price histories','Point-in-time universe definitions','Cost-aware evaluation'] },
@@ -40,6 +41,14 @@ const legacyQuestions: Record<string,string> = {
  'public-company-lab':'How can source-led company analysis make valuation assumptions and falsifiers explicit?',
 };
 for (const project of projects) if (legacyQuestions[project.slug]) project.question = legacyQuestions[project.slug];
+
+// Stable existing slugs keep their routes; source-reviewed updates replace stale summaries.
+for (const record of projectUpdates.projects) {
+  const update = record as Project;
+  const existing = projects.findIndex(project => project.slug === update.slug);
+  if (existing >= 0) projects[existing] = { ...projects[existing], ...update };
+  else projects.push(update);
+}
 
 export const publications: Publication[] = editorialExplainers.map((p,i)=>({slug:p.slug,title:p.title,authors:[],date:p.reviewedAt,lab:p.lab??labs[[4,2,3,1][i]??1].slug,abstract:p.dek,tags:p.tags??[['Markets','Explainers'],['Economics','Explainers'],['Financial systems','Explainers'],['Research','Explainers']][i]??['Explainers'],type:'FinanceDebriefed',status:'Available explainer',body:'',readMinutes:p.readMinutes,limitations:'An educational explainer from the existing Finance for All library. It is not an empirical research finding or personalized financial advice. An individual author and original publication date are not recorded; the date shown is the editorial review date.'}));
 export const episodes: Episode[] = [];

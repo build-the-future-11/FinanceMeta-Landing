@@ -1,3 +1,5 @@
+import { archivePageFor } from './archive-pages';
+import { archiveRoutes } from './content/archive-routes';
 import { networkPageFor } from './network-pages';
 import { networkRoutes } from './content/network-routes';
 import { InstitutionHome } from './landing-home';
@@ -18,6 +20,7 @@ for (const path of ['/projects',...Array.from({length:48},(_,index)=>`/projects/
 for (const path of ['/programs', '/events', '/events/calendar', ...networkRoutes.map(route => route.path)]) {
  const page=networkPageFor(path);if(page)routePages[path]=page;
 }
+for (const route of archiveRoutes) { const page=archivePageFor(route.path); if(page)routePages[route.path]=page; }
 import { renderToString } from 'react-dom/server';
 import { Site } from './site';
 export { routes, aliases } from './routes';

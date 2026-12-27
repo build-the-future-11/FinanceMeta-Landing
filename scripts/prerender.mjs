@@ -20,13 +20,15 @@ const networkStyles=manifest['src/network-pages.tsx']?.css;
 if (!networkStyles?.length) throw new Error('Catalog CSS is missing from the build manifest');
 const challengeStyles=manifest['src/challenge-pages.tsx']?.css;
 if (!challengeStyles?.length) throw new Error('Challenge workspace CSS is missing from the build manifest');
+const archiveStyles=manifest['src/archive-pages.tsx']?.css;
+if (!archiveStyles?.length) throw new Error('Archive CSS is missing');
 const hashes = {};
 function writePage(route, notFound=false) {
  const legacy=route.path==='/finance-for-all';
  const canonical=base+(route.path==='/'?'':route.path);
  const title=`${route.title} | FinanceMeta`;
  const meta=`<title>${escape(title)}</title><meta name="description" content="${escape(route.description)}"/><link rel="canonical" href="${canonical}"/><meta property="og:title" content="${escape(title)}"/><meta property="og:description" content="${escape(route.description)}"/><meta property="og:type" content="${publications.some(p=>route.path.endsWith('/'+p.slug))?'article':'website'}"/><meta property="og:url" content="${canonical}"/><meta property="og:image" content="${base}/social-preview.png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="FinanceMeta — Research the systems moving capital"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="${escape(title)}"/><meta name="twitter:description" content="${escape(route.description)}"/><meta name="twitter:image" content="${base}/social-preview.png"/><meta name="twitter:image:alt" content="FinanceMeta — Research the systems moving capital"/>${(notFound||route.path==='/search')?'<meta name="robots" content="noindex"/>':''}${!legacy?`<link rel="stylesheet" href="/assets/${css}"/>`:''}`;
- const routeStyles=(route.path==='/'?homeStyles:route.path==='/union'?unionStyles:/^\/challenges(?:\/prepare)?$/.test(route.path)?challengeStyles:/^\/(programs|events)(\/|$)/.test(route.path)?networkStyles:[]).map(file=>`<link rel="stylesheet" href="/${escape(file)}"/>`).join('');
+ const routeStyles=(route.path.startsWith('/archive')?archiveStyles:route.path==='/'?homeStyles:route.path==='/union'?unionStyles:/^\/challenges(?:\/prepare)?$/.test(route.path)?challengeStyles:/^\/(programs|events)(\/|$)/.test(route.path)?networkStyles:[]).map(file=>`<link rel="stylesheet" href="/${escape(file)}"/>`).join('');
  const preloads=legacy?'':`<link rel="modulepreload" href="/assets/${siteScript}"/>${route.path.startsWith('/publications/financedebriefed/')?`<link rel="modulepreload" href="/assets/${articleScript}"/>`:''}`;
  const record=structuredRecord(route.path,base);
  const structured=record?`<script type="application/ld+json">${JSON.stringify(record).replace(/</g,'\\u003c')}</script>`:'';
